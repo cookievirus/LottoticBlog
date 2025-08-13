@@ -1,0 +1,7 @@
+:root {
+  --font-sans: 'Sarabun', sans-serif;
+}
+
+html, body {
+  font-family: 'Sarabun', sans-serif !important;
+}
